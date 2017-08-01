@@ -5,7 +5,7 @@
 * Maven
 * Spring Boot
 * Spring Social Twitter
-        * org.springframework.social.twitter.api
+	* org.springframework.social.twitter.api
 
 ## 機能一覧
 1. 認可機能
@@ -19,14 +19,14 @@
 
 ### 2. フォロワー一覧取得機能
 * 認証アカウントのフォロワー一覧を取得する。
-        * Twitter#FriendOperations()
-        * FriendOperations#getFollowers()
+	* Twitter#FriendOperations()
+	* FriendOperations#getFollowers()
 
 ### 3. リツイートユーザー一覧取得機能
 * 認証アカウントのツイートをリツイートしているアカウントの一覧を取得する。
-        * Twitter#TimelineOperations()
-        * TimelineOperations#getRetweetsOfMe(int page, int pageSize)
-        * Tweet#getFromUser() or Tweet#getUser()
+	* Twitter#TimelineOperations()
+	* TimelineOperations#getRetweetsOfMe(int page, int pageSize)
+	* Tweet#getFromUser() or Tweet#getUser()
 
 ### 4. ダイレクトメッセージユーザー一覧取得機能
 *  認証アカウントのとDMのやり取りがあるアカウントの一覧を取得する
