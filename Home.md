@@ -28,7 +28,7 @@
         * TimelineOperations#getRetweetsOfMe(int page, int pageSize)
         * Tweet#getFromUser() or Tweet#getUser()
 
-### 4. ダイレクトメッセージ機能？
+### 4. ダイレクトメッセージユーザー一覧取得機能
 *  認証アカウントのとDMのやり取りがあるアカウントの一覧を取得する
 
 ## 画面
