@@ -20,7 +20,7 @@
 ### 2. フォロワー一覧取得機能
 * 認証アカウントのフォロワー一覧を取得する。
 	* Twitter#FriendOperations()
-	* FriendOperations#getFollowers()
+	* FriendOperations#getFollowersInCursor(long cursor)
 
 ### 3. リツイートユーザー一覧取得機能
 * 認証アカウントのツイートをリツイートしているアカウントの一覧を取得する。
